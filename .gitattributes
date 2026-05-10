@@ -1,0 +1,3 @@
+*.asset filter=vrc
+*.prefab filter=vrc
+*.unity filter=vrc

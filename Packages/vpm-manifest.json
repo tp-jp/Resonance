@@ -1,1 +1,42 @@
-{"dependencies": {}, "locked": {}}
+{
+  "dependencies": {
+    "com.tplab.sceneflow": {
+      "version": "2.1.0"
+    },
+    "com.vrchat.core.vpm-resolver": {
+      "version": "0.1.29"
+    },
+    "com.vrchat.worlds": {
+      "version": "3.10.3"
+    },
+    "com.tplab.sceneresolver": {
+      "version": "1.1.0"
+    }
+  },
+  "locked": {
+    "com.tplab.sceneflow": {
+      "version": "2.1.0",
+      "dependencies": {}
+    },
+    "com.vrchat.core.vpm-resolver": {
+      "version": "0.1.29",
+      "dependencies": {}
+    },
+    "com.vrchat.worlds": {
+      "version": "3.10.3",
+      "dependencies": {
+        "com.vrchat.base": "3.10.3"
+      }
+    },
+    "com.vrchat.base": {
+      "version": "3.10.3",
+      "dependencies": {}
+    },
+    "com.tplab.sceneresolver": {
+      "version": "1.1.0",
+      "dependencies": {
+        "com.tplab.sceneflow": "^2.0.0"
+      }
+    }
+  }
+}

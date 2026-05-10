@@ -1,0 +1,18 @@
+{
+  "name": "com.tplab.resonance",
+  "displayName": "Resonance",
+  "version": "1.0.0",
+  "unity": "2022.3",
+  "description": "",
+  "gitDependencies": {},
+  "vpmDependencies": {
+    "com.tplab.sceneflow": "^2.0.0",
+    "com.tplab.sceneresolver": "^1.1.0"
+  },
+  "author": {
+    "name": "tp.jp",
+    "url": "https://github.com/tp-jp"
+  },
+  "legacyFolders": {},
+  "legacyFiles": {}
+}
