@@ -2,7 +2,7 @@ using TpLab.SceneFlow.Editor.Cores;
 using TpLab.SceneFlow.Editor.Passes;
 using TpLab.SceneResolver.Editor;
 
-namespace Editor
+namespace TpLab.Resonance.Editor
 {
     public class ResonanceBuildPass : PassBase
     {
