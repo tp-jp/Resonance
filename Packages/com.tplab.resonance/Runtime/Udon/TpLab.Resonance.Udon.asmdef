@@ -3,7 +3,9 @@
     "rootNamespace": "TpLab.Resonance.Udon",
     "references": [
         "GUID:3c1bc1267eab5884ebe7f232c09ee0d9",
-        "GUID:99835874ee819da44948776e0df4ff1d"
+        "GUID:99835874ee819da44948776e0df4ff1d",
+        "GUID:e87488c8fbc36d047a435d2054d46ae3",
+        "GUID:0cf57d3f142f412418ec47ba859950b5"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],

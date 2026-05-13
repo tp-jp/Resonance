@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.Audio;
 
-namespace TpLab.Resonance.Editor
+namespace TpLab.Resonance.Scripts
 {
     /// <summary>
     /// 音の定義を表すクラス。
@@ -43,7 +43,7 @@ namespace TpLab.Resonance.Editor
 
         [SerializeField]
         [Range(-1f, 1f)]
-        float stereoPan;
+        float panStereo;
 
         [SerializeField]
         [Range(0f, 1f)]
@@ -75,16 +75,16 @@ namespace TpLab.Resonance.Editor
         float maxDistance = 500f;
 
         [SerializeField]
-        AnimationCurve customRolloffCurve = AnimationCurve.Linear(0f, 1f, 1f, 0f);
+        AnimationCurve customRolloffCurve = AnimationCurve.Linear(0f, 0f, 1f, 1f);
 
         [SerializeField]
-        AnimationCurve spatialBlendCurve = AnimationCurve.Linear(0f, 0f, 1f, 0f);
+        AnimationCurve spatialBlendCurve = AnimationCurve.Constant(0f, 0f, 0f);
 
         [SerializeField]
-        AnimationCurve reverbZoneMixCurve = AnimationCurve.Linear(0f, 1f, 1f, 1f);
+        AnimationCurve reverbZoneMixCurve = AnimationCurve.Constant(0f, 0f, 0f);
 
         [SerializeField]
-        AnimationCurve spreadCurve = AnimationCurve.Linear(0f, 0f, 1f, 0f);
+        AnimationCurve spreadCurve = AnimationCurve.Constant(0f, 0f, 0f);
 
         public AudioClip Clip => clip;
         public AudioMixerGroup OutputAudioMixerGroup => outputAudioMixerGroup;
@@ -96,7 +96,7 @@ namespace TpLab.Resonance.Editor
         public bool Loop => loop;
         public float Volume => volume;
         public float Pitch => pitch;
-        public float StereoPan => stereoPan;
+        public float PanStereo => panStereo;
         public float SpatialBlend => spatialBlend;
         public float ReverbZoneMix => reverbZoneMix;
         public int Priority => priority;

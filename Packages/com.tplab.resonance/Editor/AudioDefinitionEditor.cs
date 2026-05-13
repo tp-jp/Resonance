@@ -1,4 +1,5 @@
 using System;
+using TpLab.Resonance.Scripts;
 using UnityEditor;
 using UnityEngine;
 
@@ -141,7 +142,7 @@ namespace TpLab.Resonance.Editor
 
             previewSource.volume = definition.Volume;
             previewSource.pitch = definition.Pitch;
-            previewSource.panStereo = definition.StereoPan;
+            previewSource.panStereo = definition.PanStereo;
             previewSource.spatialBlend = definition.SpatialBlend;
             previewSource.reverbZoneMix = definition.ReverbZoneMix;
             previewSource.priority = definition.Priority;

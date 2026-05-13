@@ -1,4 +1,6 @@
-﻿using UdonSharp;
+﻿using TpLab.Resonance.Scripts;
+using TpLab.SceneResolver;
+using UdonSharp;
 using UnityEngine;
 
 namespace TpLab.Resonance.Udon
@@ -6,11 +8,15 @@ namespace TpLab.Resonance.Udon
     /// <summary>
     /// カタログのインデックスに対応する音を再生するためのクラス。
     /// </summary>
+    [UdonBehaviourSyncMode(BehaviourSyncMode.Manual)]
+    [RequireComponent(typeof(AudioCueDefinition))]
     public class AudioCue : UdonSharpBehaviour
     {
+        [Resolve(ResolveSource.Scene)]
         [SerializeField]
         AudioOneShotPlayer oneShotPlayer;
 
+        [Resolve(ResolveSource.Scene)]
         [SerializeField]
         AudioLoopPlayer loopPlayer;
 

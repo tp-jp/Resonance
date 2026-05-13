@@ -6,6 +6,7 @@ namespace TpLab.Resonance.Udon
     /// <summary>
     /// 音のカタログを管理するクラス。
     /// </summary>
+    [UdonBehaviourSyncMode(BehaviourSyncMode.None)]
     public class AudioCatalog : UdonSharpBehaviour
     {
         [SerializeField]

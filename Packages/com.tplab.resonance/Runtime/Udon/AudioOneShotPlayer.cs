@@ -1,4 +1,5 @@
-﻿using UdonSharp;
+﻿using System;
+using UdonSharp;
 using UnityEngine;
 
 namespace TpLab.Resonance.Udon
@@ -67,17 +68,28 @@ namespace TpLab.Resonance.Udon
         void ApplySettings(AudioSource source, AudioCatalogEntry entry)
         {
             source.clip = entry.clip;
+            // source.outputAudioMixerGroup = entry.outputAudioMixerGroup;
+            source.mute = entry.mute;
+            // source.bypassEffects = entry.bypassEffects;
+            // source.bypassListenerEffects = entry.bypassListenerEffects;
+            source.bypassReverbZones = entry.bypassReverbZones;
+            source.playOnAwake = entry.playOnAwake;
+            source.loop = entry.loop;
+            
             source.volume = entry.volume;
             source.pitch = entry.pitch;
+            source.panStereo = entry.panStereo;
 
             source.spatialBlend = entry.spatialBlend;
+            source.reverbZoneMix = entry.reverbZoneMix;
+            source.priority = entry.priority;
+
+            source.dopplerLevel = entry.dopplerLevel;
+            source.spread = entry.spread;
+
+            source.rolloffMode = entry.rolloffMode;
             source.minDistance = entry.minDistance;
             source.maxDistance = entry.maxDistance;
-            source.rolloffMode = entry.rolloffMode;
-
-            source.spread = entry.spread;
-            source.dopplerLevel = entry.dopplerLevel;
-            source.reverbZoneMix = entry.reverbZoneMix;
 
             source.SetCustomCurve(AudioSourceCurveType.CustomRolloff, entry.customRolloffCurve);
             source.SetCustomCurve(AudioSourceCurveType.SpatialBlend, entry.spatialBlendCurve);
